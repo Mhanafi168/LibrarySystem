@@ -1,5 +1,4 @@
 module Library.Models
-
 open System
 
 type BookStatus =
