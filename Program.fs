@@ -9,3 +9,4 @@ let main _ =
     Application.EnableVisualStyles()
     Application.Run(Library.UI.buildForm ())
     0
+    
